@@ -17,4 +17,5 @@ Exploração e visualização dos resultados
 Demonstrar habilidades em engenharia e análise de dados com processamento distribuído, utilizando Spark para otimizar operações em grandes datasets e gerar insights a partir dos dados.
 
 https://www.databricks.com/br
-**passo a passo: criar conta -> catalog -> upload das tabelas no workspace -> new notebook -> exporta os dados utilizando 'dbutils.fs.ls'**
+
+**Passo a passo: criar conta -> catalog -> upload das tabelas no workspace -> new notebook -> exporta os dados utilizando 'dbutils.fs.ls'**

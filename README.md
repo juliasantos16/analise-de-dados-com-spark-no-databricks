@@ -18,4 +18,4 @@ Demonstrar habilidades em engenharia e análise de dados com processamento distr
 
 https://www.databricks.com/br
 
-**Passo a passo: criar conta -> catalog -> upload das tabelas no workspace -> new notebook -> exporta os dados utilizando 'dbutils.fs.ls'**
+**Passo a passo: criar conta -> catalog -> upload das tabelas no workspace -> new notebook -> cria seu df utilizando 'dbutils.fs.ls'**

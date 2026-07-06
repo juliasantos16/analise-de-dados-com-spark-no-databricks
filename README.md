@@ -10,12 +10,4 @@ Tratamento de valores nulos e inconsistências
 Agrupamentos e agregações (groupBy, sum, count)
 Ordenação e análise de métricas
 Manipulação de colunas e transformação de dados
-Exploração e visualização dos resultados
-
-**🎯 Objetivo**
-
-Demonstrar habilidades em engenharia e análise de dados com processamento distribuído, utilizando Spark para otimizar operações em grandes datasets e gerar insights a partir dos dados.
-
-https://www.databricks.com/br
-
-**Passo a passo: criar conta -> catalog -> upload das tabelas no workspace -> new notebook -> cria seu df utilizando 'dbutils.fs.ls'**
+Exploração e visualização dos dados
